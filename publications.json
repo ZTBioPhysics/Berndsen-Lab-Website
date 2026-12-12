@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T17:57:06.855148Z",
+  "last_updated": "2026-12-12T16:47:59.165828Z",
   "scholar_id": "u9i3_ywAAAAJ",
   "total_publications": 34,
   "publications": [
@@ -38,6 +38,15 @@
       "citations": 3,
       "url": "https://journals.asm.org/doi/abs/10.1128/iai.00601-24",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=u9i3_ywAAAAJ&citation_for_view=u9i3_ywAAAAJ:R3hNpaxXUhUC"
+    },
+    {
+      "title": "BPS2025-Human infection with enterotoxigenic E. coli elicits multiple modes of antibody-mediated inhibition of the EatA mucin-degrading protease",
+      "authors": "David P Buckley and Tim J Vickers and Ali Ellebedy and Zachary T Berndsen and James M Fleckenstein",
+      "year": 2025,
+      "venue": "Biophysical Journal 124 (3), 48a, 2025",
+      "citations": 1,
+      "url": "https://www.cell.com/biophysj/abstract/S0006-3495(24)01053-1",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=u9i3_ywAAAAJ&citation_for_view=u9i3_ywAAAAJ:_Qo2XoVZTnwC"
     },
     {
       "title": "HUMAN INFECTION WITH ENTEROTOXIGENIC E. COLI ELICITS ANTIBODIES THAT BROADLY NEUTRALIZE MUCIN-DEGRADING PROTEASES OF PATHOGENIC E. COLI AND SHIGELLA",
@@ -83,15 +92,6 @@
       "citations": 0,
       "url": "https://www.cell.com/biophysj/abstract/S0006-3495(24)03517-3",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=u9i3_ywAAAAJ&citation_for_view=u9i3_ywAAAAJ:RHpTSmoSYBkC"
-    },
-    {
-      "title": "BPS2025-Human infection with enterotoxigenic E. coli elicits multiple modes of antibody-mediated inhibition of the EatA mucin-degrading protease",
-      "authors": "David P Buckley and Tim J Vickers and Ali Ellebedy and Zachary T Berndsen and James M Fleckenstein",
-      "year": 2025,
-      "venue": "Biophysical Journal 124 (3), 48a, 2025",
-      "citations": 0,
-      "url": "https://www.cell.com/biophysj/abstract/S0006-3495(24)01053-1",
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=u9i3_ywAAAAJ&citation_for_view=u9i3_ywAAAAJ:_Qo2XoVZTnwC"
     },
     {
       "title": "Repeat modules and N-linked glycans define structure and antigenicity of a critical enterotoxigenic E. coli adhesin",
@@ -224,7 +224,7 @@
       "authors": "Kimmo Rantalainen and Zachary T Berndsen and Sasha Murrell and Liwei Cao and Oluwarotimi Omorodion and Jonathan L Torres and Mengyu Wu and Jeffrey Umotoy and Jeffrey Copps and Pascal Poignard and Elise Landais and James C Paulson and Ian A Wilson and Andrew B Ward",
       "year": 2018,
       "venue": "Cell reports 23 (11), 3249-3261, 2018",
-      "citations": 74,
+      "citations": 75,
       "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(18)30792-7",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=u9i3_ywAAAAJ&citation_for_view=u9i3_ywAAAAJ:eQOLeE2rZwMC"
     },
